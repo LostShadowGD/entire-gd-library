@@ -1,5 +1,5 @@
 # entire-gd-library
-A python script that generates a Geometry Dash level that uses every song in the music (and SFX) library. (Also includes the final built level, using the latest library as of 28-11-2026.)
+A python script that generates a Geometry Dash level that uses every song in the music (and SFX) library. This repo also includes the final built level, using the latest library as of 28-11-2026, which includes 13082 songs and 23811 sound effects.
 
 ## How Useful is This?
 Not very.<br>
