@@ -1,4 +1,5 @@
 # entire-gd-library
-A python script that generates a Geometry Dash level that uses every song in the music library.
+A python script that generates a Geometry Dash level that uses every song in the music (and SFX) library. (Also includes the final built level, using the latest library as of 28-11-2026.)
 
-Also includes the final level, as of 28-11-2026.
+## How Useful is This?
+Not very. Not only is it highly impractical to have a single GD level use the entire music and SFX library (as it's literally TENS of gigabytes), but the game doesn't even let you upload it. I can't even figure out how to make it download all of the songs + SFXes.
