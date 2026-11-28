@@ -73,7 +73,7 @@ for songID in library['songs']:
     finalString += f"1,1934,2,15,3,105,155,2,13,1,36,1,392,{songID},406,1,421,1,422,0.5,10,0.5;"
 
 for sfxID in sfxLibrary['files']:
-    finalString += f"1,3602,2,15,3,105,155,2,13,1,36,1,392,{songID},406,1,421,1,422,0.5,10,0.5;"
+    finalString += f"1,3602,2,15,3,105,155,2,13,1,36,1,392,{sfxID},406,1,421,1,422,0.5,10,0.5;"
 
 lvl = lvl.replace(levelStringRaw, startString + ";" + finalString)
 
